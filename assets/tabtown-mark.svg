@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">TabTown mark</title>
+  <desc id="desc">A compact town logo with small buildings and roads.</desc>
+  <defs>
+    <linearGradient id="sky" x1="18" y1="18" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4d9f64"/>
+      <stop offset="1" stop-color="#2f8de4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#sky)"/>
+  <path d="M18 92h92" stroke="#172033" stroke-opacity=".18" stroke-width="12" stroke-linecap="round"/>
+  <path d="M63 21v88" stroke="#172033" stroke-opacity=".18" stroke-width="12" stroke-linecap="round"/>
+  <path d="M26 82V52l18-10 18 10v30z" fill="#fff3c8"/>
+  <path d="M66 82V38l18-11 18 11v44z" fill="#ffffff"/>
+  <path d="M47 82V62l15-8 15 8v20z" fill="#ffb4a4"/>
+  <path d="M26 52l18-10 18 10M66 38l18-11 18 11M47 62l15-8 15 8" fill="none" stroke="#172033" stroke-opacity=".2" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="101" cy="29" r="9" fill="#f5c84b"/>
+</svg>
